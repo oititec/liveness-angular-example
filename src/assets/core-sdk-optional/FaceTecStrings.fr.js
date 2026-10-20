@@ -1,4 +1,4 @@
-var FaceTecStrings = {
+const FaceTecStrings = {
   "FaceTec_action_ok": "OK",
   "FaceTec_action_im_ready": "JE SUIS PRÊT(E)",
   "FaceTec_action_try_again": "RÉESSAYER",
