@@ -39,7 +39,10 @@ export var SampleApp = (function () {
 
   const loadAssets = () => {
     if (initialized || initializing) {
-      SampleAppUtilities.enableControlButtons();
+      // Only allow starting a session once the SDK is actually ready.
+      if (initialized) {
+        SampleAppUtilities.enableControlButtons();
+      }
 
       return;
     }
@@ -114,8 +117,8 @@ export var SampleApp = (function () {
 
           resultProductKey = env.ProductionKeyText;
 
+          // Buttons are enabled by loadAssets once the SDK finishes initializing.
           loadAssets();
-          SampleAppUtilities.enableControlButtons();
         },
         (err: any) => {
           console.log(err);
