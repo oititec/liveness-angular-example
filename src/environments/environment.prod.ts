@@ -1,6 +1,7 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://hml.certiface.com.br',
+  // apiUrl: 'https://hml.certiface.com.br',
+  apiUrl: 'https://facecaptchav2.internal.dev.certiface.io',
   login: 'safra.epf.hml',
   pass: 'certiface2020',
   DeviceKeyIdentifier: 'dF2CabwQ6OCLFJaV2QqZhP7OUErHv0uz',
