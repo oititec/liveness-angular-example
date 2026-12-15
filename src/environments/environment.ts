@@ -4,9 +4,7 @@
 
 export const environment = {
   production: false,
-  // apiUrl: 'https://facecaptchav2.internal.dev.certiface.io',
-  apiUrl: 'https://certiface.com.br',
-
+  apiUrl: 'https://hml.certiface.com.br',
   DeviceKeyIdentifier: 'dF2CabwQ6OCLFJaV2QqZhP7OUErHv0uz',
   PublicFaceScanEncryptionKey:
     '-----BEGIN PUBLIC KEY-----\n' +
