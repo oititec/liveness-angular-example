@@ -5,7 +5,6 @@
 export const environment = {
   production: false,
   apiUrl: 'https://hml.certiface.com.br',
-
   DeviceKeyIdentifier: 'dF2CabwQ6OCLFJaV2QqZhP7OUErHv0uz',
   PublicFaceScanEncryptionKey:
     '-----BEGIN PUBLIC KEY-----\n' +
