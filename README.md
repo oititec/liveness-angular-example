@@ -22,7 +22,7 @@ Para visualizar a documentação de cada módulo, utilize os links abaixo:
 
 _data: 14/12/2026_
 
-- Liveness 3D da Fortface utilizando versão 2.6.0
+- Liveness 3D da Fortface utilizando versão 2.9.1
 
 ### [Fortface SDK: 2.6.0](https://github.com/oititec/liveness-angular-example/blob/main/src/app/fortface/README.md)
 
