@@ -18,6 +18,12 @@ Para visualizar a documentação de cada módulo, utilize os links abaixo:
 
 - [Guia rápido de atualização](https://github.com/oititec/liveness-angular-example/blob/main/src/app/update-guide/README.md)
 
+### [Fortface SDK: 2.9.2](https://github.com/oititec/liveness-angular-example/blob/main/src/app/fortface/README.md)
+
+_data: 16/12/2026_
+
+- Liveness 3D da Fortface utilizando versão 2.9.2
+
 ### [Fortface SDK: 2.9.1](https://github.com/oititec/liveness-angular-example/blob/main/src/app/fortface/README.md)
 
 _data: 14/12/2026_
